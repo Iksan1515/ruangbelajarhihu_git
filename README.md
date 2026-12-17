@@ -1,4 +1,4 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<img width="1200" height="1599" alt="poster_ruang_belajar" src="https://github.com/user-attachments/assets/6bda9486-2366-4a44-8ff6-4ccb103489fe" /><p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
 <a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
@@ -66,4 +66,5 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 
 ## Poster Ruang Belajar
-poster ini merupakan info grafis dari perancangan web ruang belajar.[Poster Ruang Belajar(poster_ruang_belajar.jpeg)
+poster ini merupakan info grafis dari perancangan web ruang belajar.[Poster Ruang Belajar] (<img width="1200" height="1599" alt="poster_ruang_belajar" src="https://github.com/user-attachments/assets/2a846b60-b77a-42b4-bbe2-07120b32c81c" />
+)
